@@ -1,0 +1,65 @@
+{
+  "accounts": [
+    {"id":"t1","kind":"taxable","owner":"self"},
+    {"id":"sp","kind":"taxable","owner":"spouse"},
+    {"id":"ira","kind":"ira","owner":"self"}
+  ],
+  "lots": [
+    {"id":"p-old","account":"t1","group":"g1","cusip":"AAAA00001","acquired":"2025-09-20","shares":"100","cost":"5000"},
+    {"id":"p-a","account":"t1","group":"g1","cusip":"AAAA00001","acquired":"2025-12-12","shares":"50","cost":"2750"},
+    {"id":"p-b","account":"t1","group":"g1","cusip":"AAAA00001","acquired":"2025-12-19","shares":"25","cost":"1125"},
+    {"id":"e-old","account":"t1","group":"g2","cusip":"AAAA00001","acquired":"2025-06-01","shares":"100","cost":"5000"},
+    {"id":"e-1","account":"t1","group":"g2","cusip":"AAAA00001","acquired":"2026-02-16","shares":"50","cost":"2000"},
+    {"id":"e-2","account":"t1","group":"g2","cusip":"AAAA00001","acquired":"2026-02-17","shares":"50","cost":"2000"},
+    {"id":"e-3","account":"t1","group":"g2","cusip":"AAAA00001","acquired":"2026-02-18","shares":"50","cost":"2000"},
+    {"id":"e-4","account":"t1","group":"g2","cusip":"AAAA00001","acquired":"2026-02-19","shares":"50","cost":"2000"},
+    {"id":"u-o1","account":"t1","group":"g3","cusip":"AAAA00001","acquired":"2025-05-01","shares":"100","cost":"5000"},
+    {"id":"u-o2","account":"t1","group":"g3","cusip":"AAAA00001","acquired":"2025-06-01","shares":"100","cost":"5000"},
+    {"id":"u-r","account":"t1","group":"g3","cusip":"AAAA00001","acquired":"2026-03-05","shares":"100","cost":"4100"},
+    {"id":"i-old","account":"t1","group":"g4","cusip":"AAAA00001","acquired":"2025-06-01","shares":"100","cost":"1000"},
+    {"id":"i-ira","account":"ira","group":"g4","cusip":"AAAA00001","acquired":"2025-12-22","shares":"100","cost":"700"},
+    {"id":"d-1","account":"t1","group":"g5","cusip":"AAAA00001","acquired":"2025-03-01","shares":"100","cost":"15800"},
+    {"id":"d-2","account":"t1","group":"g5","cusip":"AAAA00001","acquired":"2025-04-01","shares":"100","cost":"10000"},
+    {"id":"d-3","account":"t1","group":"g5","cusip":"AAAA00001","acquired":"2025-05-01","shares":"100","cost":"9500"},
+    {"id":"d-r","account":"t1","group":"g5","cusip":"AAAA00001","acquired":"2026-01-09","shares":"250","cost":"25000"},
+    {"id":"t-old","account":"t1","group":"g6","cusip":"AAAA00001","acquired":"2025-01-10","shares":"100","cost":"5000"},
+    {"id":"t-new","account":"t1","group":"g6","cusip":"AAAA00001","acquired":"2025-11-20","shares":"100","cost":"4200"},
+    {"id":"r-old","account":"t1","group":"g7","cusip":"AAAA00001","acquired":"2025-06-01","shares":"10","cost":"1000"},
+    {"id":"r-new","account":"t1","group":"g7","cusip":"AAAA00001","acquired":"2025-12-01","shares":"10","cost":"800"},
+    {"id":"q-old","account":"t1","group":"g8","cusip":"AAAA00001","acquired":"2025-06-01","shares":"10","cost":"1000"},
+    {"id":"q-new","account":"t1","group":"g8","cusip":"AAAA00001","acquired":"2025-12-01","shares":"10","cost":"800"}
+  ],
+  "sales": [
+    {"id":"p-s","account":"t1","lot":"p-old","date":"2026-01-02","shares":"100","proceeds":"4000"},
+    {"id":"e-s","account":"t1","lot":"e-old","date":"2026-02-02","shares":"100","proceeds":"4000"},
+    {"id":"u-s1","account":"t1","lot":"u-o1","date":"2026-03-02","shares":"100","proceeds":"4000"},
+    {"id":"u-s2","account":"t1","lot":"u-o2","date":"2026-03-10","shares":"100","proceeds":"4000"},
+    {"id":"i-s","account":"t1","lot":"i-old","date":"2025-12-19","shares":"100","proceeds":"600"},
+    {"id":"d-s1","account":"t1","lot":"d-1","date":"2025-12-26","shares":"100","proceeds":"12500"},
+    {"id":"d-s2","account":"t1","lot":"d-2","date":"2025-12-26","shares":"100","proceeds":"12500"},
+    {"id":"d-s3","account":"t1","lot":"d-3","date":"2025-12-26","shares":"100","proceeds":"12500"},
+    {"id":"t-s1","account":"t1","lot":"t-old","date":"2025-11-03","shares":"100","proceeds":"4000"},
+    {"id":"t-s2","account":"t1","lot":"t-new","date":"2026-02-15","shares":"100","proceeds":"6000"},
+    {"id":"r-s","account":"t1","lot":"r-old","date":"2025-11-20","shares":"10","proceeds":"750"},
+    {"id":"q-s","account":"t1","lot":"q-old","date":"2025-11-20","shares":"10","proceeds":"750"}
+  ],
+  "stated": {
+  "sales": [
+    {"sale":"u-s1","disallowed":"1000"},
+    {"sale":"u-s2","disallowed":"1000"},
+    {"sale":"r-s","form8949_code":"N","column_g":"250"},
+    {"sale":"q-s","form8949_code":"W","column_g":"-250"}
+  ],
+  "lots": [
+    {"lot":"p-a","adjusted_basis":"2750"},
+    {"lot":"e-1","adjusted_basis":"2250"},
+    {"lot":"e-2","adjusted_basis":"2250"},
+    {"lot":"e-3","adjusted_basis":"2250"},
+    {"lot":"e-4","adjusted_basis":"2250"},
+    {"lot":"i-ira","adjusted_basis":"1100"},
+    {"lot":"d-r","adjusted_basis":"28300"},
+    {"lot":"t-new","term_at":{"date":"2026-02-15","term":"short"}}
+  ],
+  "net_gain": "2200"
+  }
+}
